@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Метео-дневник"
+        android:textStyle="bold"
+        android:textSize="24sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBackHomeDiary"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:text="На главную" />
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <RadioButton
+            android:id="@+id/rbGood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Хорошо" />
+
+        <RadioButton
+            android:id="@+id/rbNormal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Нормально" />
+
+        <RadioButton
+            android:id="@+id/rbBad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Плохо"
+            android:checked="true" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Симптомы:"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"/>
+
+    <CheckBox android:id="@+id/cbHeadache" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Головная боль"/>
+    <CheckBox android:id="@+id/cbSleepy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сонливость"/>
+    <CheckBox android:id="@+id/cbFatigue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Усталость"/>
+    <CheckBox android:id="@+id/cbJoints" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Боли в суставах"/>
+    <CheckBox android:id="@+id/cbIrritable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Раздражительность"/>
+    <CheckBox android:id="@+id/cbPressure" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Скачки давления"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaveDiary"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="8dp"
+        android:text="Сохранить запись"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/diaryRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Профиль пользователя"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackHomeProfile"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:text="На главную" />
+
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:inputType="number"
+            android:hint="Возраст" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Тип метеочувствительности" />
+
+        <Spinner
+            android:id="@+id/spSensitivity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Хронические заболевания" />
+
+        <Spinner
+            android:id="@+id/spDiseases"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Настройки уведомлений"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/swNotifyKp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Магнитная буря" />
+
+        <Switch
+            android:id="@+id/swNotifyPressure"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Резкое падение давления" />
+
+        <Switch
+            android:id="@+id/swNotifyTemp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Перепад температуры" />
+
+        <TextView
+            android:id="@+id/tvMlSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#EEF5FF"
+            android:padding="10dp"
+            android:text="ML-модуль: пока недостаточно данных."
+            android:textColor="#1E3A5F"
+            android:textSize="14sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveProfile"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:text="Сохранить" />
+    </LinearLayout>
+</ScrollView>
